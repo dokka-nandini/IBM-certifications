@@ -3,9 +3,15 @@
 ## IBM Gen - AI Developer
 
 
-<img src="python.png" alt="">
+<img src="gen-ai.png" alt="">
+
+<img src="gen-1.png" alt="">
+
+<img src="gen-2.png" alt="">
+
+<img src="gen-2.png" alt="">
 
 
-## Google AI Developer
+## React Developer
 
-<img src="AI.png" alt="">
+<img src="react.png" alt="">
